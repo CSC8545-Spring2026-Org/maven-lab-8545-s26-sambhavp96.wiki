@@ -61,3 +61,4 @@ Here's the part of the output of test run:
 Searching for the `plugin` keyword didn't yield any results. However, there are plugins like `resources:3.3.1:resources`, `compiler:3.13.0:compile` that ran when build command was executed.
 
 # Deployment
+After running the Maven build again with new configuration, the output displays that the build was a success. We can see and new plugin `jar:3.4.1:jar` that ran to build the output file. Browsing to the target directory, there are two need output files: `maven-lab-0.0.1-SNAPSHOT.jar` & `maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar`.
