@@ -1,7 +1,7 @@
 # Running build command
 The build ran successfully. Looking at the output, it first did clean, then checked for the `resource` directory (which didn't exist, so it skipped it) and then compiled the source file to `target\classes` directory.
 
-Looking into the `target\classes` directory, it does look like the target class was compiled into the directory. Since, the source file only had a single class, only single class was compiled. However, it looks like that the test classes were not compiled.
+Looking into the `target\classes` directory, it does look like the `ConsoleApp` class was compiled into the directory. Since, the source file only had a single class, only single class was compiled. However, it looks like that the test classes were not compiled.
 
 <img width="1123" height="223" alt="image" src="https://github.com/user-attachments/assets/b6e8b8ab-05ff-4508-947e-d66982aa3dd0" />
 
@@ -38,3 +38,26 @@ WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 [INFO] Finished at: 2026-03-24T19:23:30-04:00
 [INFO] [1m------------------------------------------------------------------------
 ```
+Next, running clean command then clears all the pre-compiled code. So, it just deletes the `target` directory.
+
+# Running maven test
+
+After running the maven test, the console output shows that it compiles our source class & also the test class into the `target\test-classes` directory. A single test was run and passed successfully.
+
+Here's the part of the output of test run:
+```
+
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.studio.sample.[1mSampleTest[m
+[INFO] [1;32mTests run: [0;1;32m1[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.077 s -- in edu.studio.sample.[1mSampleTest[m
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] [1;32mTests run: 1, Failures: 0, Errors: 0, Skipped: 0[m
+```
+
+Searching for the `plugin` keyword didn't yield any results. However, there are plugins like `resources:3.3.1:resources`, `compiler:3.13.0:compile` that ran when build command was executed.
+
+# Deployment
