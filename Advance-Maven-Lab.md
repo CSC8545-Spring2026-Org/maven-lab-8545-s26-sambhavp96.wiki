@@ -39,3 +39,38 @@ It also generates a html site with all the reports in the `target/site` reposito
 
 We can browse through all the reports from the menu on the left.
 
+# Importing [unirest-java](https://github.com/Kong/unirest-java)
+
+## Lifecyle Phases
+
+### clean
+
+After executing clean phase of Maven build, we can see that the build runs successfully and that it processes 8 modules, and deletes target directory for each modules.
+
+<img width="727" height="798" alt="image" src="https://github.com/user-attachments/assets/316b180e-a3a8-4ff7-b0d1-70764b887df0" />
+
+### compile
+
+After clean phase, we execute compile phase by running the build with `compiler:compile` goal. After executing the compile phase, the build compiles java source files for all the modules.
+
+<img height="467" alt="image" src="https://github.com/user-attachments/assets/5715289d-5ea3-48d0-9391-b781a2ab052e" />
+
+### package
+
+After compilation, we execute the package phase by running the build with `jar:jar` goal. This phase generates JAR for each of the modules inside the `target` directory.
+
+### verify
+
+During the verify phase, it attempts to run license checks, code coverage and checkstlye, compile test code, run tests, package jar for each module. However, the testing of the `unirest-modules-jackson` module fails with 3 failures, which then skips other modules and fails the build.
+
+<img height="488" alt="image" src="https://github.com/user-attachments/assets/a5618aaf-f997-4254-bf46-e9811c187218" />
+
+### install
+
+During this phase, Maven runs through the install lifecycle, which includes license header checks, Checkstyle validation, compilation of code, execution of unit tests, generation of JAR. However, again, the build fails during test execution of the unirest-modules-jackson module due to three failing unit tests. As a result, it skips all other modules, and stops the build with a failure.
+
+<img width="1158" height="705" alt="image" src="https://github.com/user-attachments/assets/954d420e-97d6-4a88-875e-c8a95dd25eda" />
+
+<img width="1190" height="749" alt="image" src="https://github.com/user-attachments/assets/496fe43a-b3a1-4d53-a35a-2dd40d5b1eca" />
+
+
