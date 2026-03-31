@@ -62,3 +62,7 @@ Searching for the `plugin` keyword didn't yield any results. However, there are 
 
 # Deployment
 After running the Maven build again with new configuration, the output displays that the build was a success. We can see and new plugin `jar:3.4.1:jar` that ran to build the output file. Browsing to the target directory, there are two need output files: `maven-lab-0.0.1-SNAPSHOT.jar` & `maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar`.
+
+# Execution
+After running the application, I get the following output:
+<img width="1092" height="111" alt="image" src="https://github.com/user-attachments/assets/a60054cc-f852-4c2b-bb71-b36fa8e11180" />
