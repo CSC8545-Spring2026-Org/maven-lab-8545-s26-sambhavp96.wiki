@@ -22,6 +22,17 @@ To verify that our push trigger is working correctly, we make a minor change, pu
 
 <img height="467" alt="image" src="https://github.com/user-attachments/assets/f036c611-fc99-4517-9746-558dd552a4d6" />
 
+# Scheduled Build
+
+We update the YAML file to create a cron trigger to run a scheduled build. The should run every 12 minutes.
+
+<img width="684" alt="Screenshot 2026-04-10 105111" src="https://github.com/user-attachments/assets/b5e9ba87-039a-4a30-938e-ee5e322ef19c" />
+
+After pushing the changes, we can see our scheduled builds running:
+
+<img height="456" alt="Screenshot 2026-04-10 105427" src="https://github.com/user-attachments/assets/877d2c17-f0a7-4d98-aa0b-4ca65b09f37c" />
+
+
 # Adding Status Badge
 
 Finally, we add a status badge to our README.md file, to show the status of our workflow.
