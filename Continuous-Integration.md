@@ -22,3 +22,9 @@ To verify that our push trigger is working correctly, we make a minor change, pu
 
 <img height="467" alt="image" src="https://github.com/user-attachments/assets/f036c611-fc99-4517-9746-558dd552a4d6" />
 
+# Adding Status Badge
+
+Finally, we add a status badge to our README.md file, to show the status of our workflow.
+
+<img width="1918" height="906" alt="image" src="https://github.com/user-attachments/assets/9ea7968e-36dd-4812-8087-4f5346d8d6ed" />
+
